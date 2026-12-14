@@ -1,4 +1,6 @@
-# Park-Net Frontend
+﻿# Park-Net Frontend
+
+[![CI](https://github.com/codeuserbelike/park-net-frontend/actions/workflows/ci.yml/badge.svg)](https://github.com/codeuserbelike/park-net-frontend/actions/workflows/ci.yml)
 
 Aplicación web desarrollada con **Vue 3**, **Vite**, **Pinia** y **Tailwind CSS** para la gestión de parqueaderos y sorteos en conjuntos residenciales (propiedad horizontal), conectada con la API REST de [park-net-backend](https://github.com/codeuserbelike/park-net-backend).
 
@@ -70,3 +72,4 @@ park-net-frontend/
 ├── package.json
 └── vite.config.js
 ```
+
